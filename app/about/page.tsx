@@ -34,7 +34,7 @@ const FEATURES = [
 
 const CONTACT = [
   { icon: Phone, label: 'Call Us', value: formatPhoneDisplay() },
-  { icon: Mail, label: 'Email Us', value: 'ananyaboutique9495@gmail.com' },
+  { icon: Mail, label: 'Email Us', value: 'Yazhalicollectionshop@gmail.com' },
   { icon: MapPin, label: 'Visit Us', value: 'Mumbai, Maharashtra, India' },
   { icon: Clock, label: 'Hours', value: 'Mon – Sun: 7am – 10pm' },
 ];
@@ -56,7 +56,7 @@ export default function AboutPage() {
             <span className="text-luxury-gold italic">Since 1994</span>
           </h1>
           <p className="text-emerald-100/70 text-lg leading-relaxed mb-8">
-            Annaya Shopping started as a small dream to preserve the rich heritage of
+            Yazhali Collection started as a small dream to preserve the rich heritage of
             Indian textiles while embracing modern aesthetics. From intricate hand-woven
             sarees to contemporary silhouettes, we bring you the finest craftsmanship.
           </p>

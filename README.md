@@ -1,4 +1,4 @@
-# Annaya Shopping — Next.js 15
+# Yazhali Collection — Next.js 15
 
 A full-stack e-commerce boutique app built with **Next.js 15 App Router**, **Tailwind CSS v4**, **Mongoose / MongoDB Atlas**, and **Framer Motion**.
 
@@ -67,7 +67,7 @@ Edit `.env.local`:
 
 ```env
 MONGODB_URI=mongodb+srv://<user>:<password>@cluster0.xxxxx.mongodb.net/ananya?retryWrites=true&w=majority
-NEXT_PUBLIC_WHATSAPP_NUMBER=917600558179
+NEXT_PUBLIC_WHATSAPP_NUMBER=917568060088
 ```
 
 ### 3. Run the development server

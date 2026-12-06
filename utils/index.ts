@@ -13,9 +13,9 @@ export function formatPrice(price: number) {
   }).format(price);
 }
 
-export const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? '917600558179';
+export const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? '917568060088';
 
-// Formats the raw number (e.g. 917600558179) as +91 76005 58179 for display
+// Formats the raw number (e.g. 917568060088) as +91 75680 60088 for display
 export function formatPhoneDisplay(raw: string = WHATSAPP_NUMBER): string {
   const digits = raw.replace(/\D/g, '');
   // Handle with country code 91 prefix (12 digits) or without (10 digits)

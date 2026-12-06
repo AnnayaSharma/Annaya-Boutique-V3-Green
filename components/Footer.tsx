@@ -26,10 +26,10 @@ const Footer: React.FC = () => {
         <div className="space-y-6">
           <Link href="/" className="flex flex-col items-start">
             <span className="text-2xl font-serif font-bold tracking-widest text-white uppercase">
-              Annaya
+              Yazhali
             </span>
             <span className="text-xs tracking-[0.3em] font-medium text-luxury-gold -mt-1 uppercase">
-              Shopping
+              Collection
             </span>
           </Link>
           <p className="text-sm leading-relaxed text-emerald-100/60">
@@ -103,7 +103,7 @@ const Footer: React.FC = () => {
           <div className="space-y-4">
             {[
               { Icon: Phone, label: 'Call Us', value: formatPhoneDisplay() },
-              { Icon: Mail, label: 'Email Us', value: 'ananyaboutique9495@gmail.com' },
+              { Icon: Mail, label: 'Email Us', value: 'Yazhalicollectionshop@gmail.com' },
               { Icon: MapPin, label: 'Visit Us', value: 'Mumbai, Maharashtra, India' },
               { Icon: Clock, label: 'Hours', value: 'Mon – Sun: 7am – 10pm' },
             ].map(({ Icon, label, value }) => (
@@ -124,7 +124,7 @@ const Footer: React.FC = () => {
       {/* Bottom bar */}
       <div className="max-w-7xl mx-auto px-4 lg:px-8 mt-16 pt-8 border-t border-emerald-900/30">
         <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-xs tracking-wider text-emerald-100/30 uppercase font-medium">
-          <p>© {year} Annaya Shopping. All Rights Reserved.</p>
+          <p>© {year} Yazhali Collection. All Rights Reserved.</p>
           <div className="flex items-center gap-8">
             <button className="hover:text-luxury-gold transition-colors">
               Privacy Policy
