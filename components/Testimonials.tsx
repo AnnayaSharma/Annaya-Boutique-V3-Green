@@ -9,88 +9,89 @@ const TESTIMONIALS = [
     id: 1,
     name: "Ananya Sharma",
     role: "Bride-to-be",
+    avatar: "/5.jpg",
     text: "The Royal Emerald collection made my dream wedding look a reality. The craftsmanship is truly unparalleled.",
   },
   {
     id: 2,
-    name: "Priya Patel",
-    role: "Fashion Blogger",
-    text: "I've never seen such intricate embroidery work. Yazhali Collection is my go-to for every festive season.",
+    name: "Rohan Mehta",
+    role: "Software Engineer",
+    avatar: "/1.jpg",
+    text: "Bought a Banarasi silk saree as an anniversary gift for my wife. She loved the weave and rich emerald finish.",
   },
   {
     id: 3,
     name: "Meera Reddy",
     role: "Architect",
+    avatar: "/3.jpg",
     text: "Elegant, sophisticated, and comfortable. Their sarees are a perfect blend of tradition and modern style.",
   },
   {
     id: 4,
     name: "Sanjana Gupta",
     role: "Doctor",
+    avatar: "/2.jpg",
     text: "The quality of the fabric is exceptional. I felt like royalty wearing the Banarasi Silk saree.",
   },
   {
     id: 5,
     name: "Aditi Rao",
     role: "Entrepreneur",
+    avatar: "/6.jpg",
     text: "Their customer service is as premium as their clothes. Highly recommended for bespoke bridal wear.",
   },
   {
     id: 6,
-    name: "Riya Singh",
-    role: "Interior Designer",
-    text: "Every piece tells a story. The attention to detail in the zardozi work is mind-blowing.",
+    name: "Arjun Nair",
+    role: "Product Manager",
+    avatar: "/4.jpg",
+    text: "Ordered festive outfits for my mother and sister from Yazhali Collection. Delivery was quick and packaging felt luxurious.",
   },
   {
     id: 7,
-    name: "Kavita Iyer",
-    role: "Artist",
-    text: "I love how they preserve traditional techniques while keeping the silhouettes contemporary.",
+    name: "Vikram Desai",
+    role: "Business Owner",
+    avatar: "/1.jpg",
+    text: "The attention to detail in their zardozi and handloom pieces is unmatched. My go-to boutique for family wedding shopping.",
   },
   {
     id: 8,
     name: "Nisha Verma",
     role: "Model",
+    avatar: "/5.jpg",
     text: "Walking for Yazhali Collection was an honor. Their designs are truly pieces of art.",
   },
   {
     id: 9,
     name: "Divya Kapoor",
     role: "HR Director",
+    avatar: "/2.jpg",
     text: "Picked up a lehenga for my sister's wedding and it was the star of the evening!",
   },
   {
     id: 10,
     name: "Amrita Kaur",
     role: "Chef",
+    avatar: "/3.jpg",
     text: "The colors are vibrant and stay true to what's shown online. A wonderful shopping experience.",
   },
   {
     id: 11,
-    name: "Ishita Bose",
-    role: "Journalist",
-    text: "Timeless designs that you can pass down through generations. Worth every penny.",
+    name: "Karthik Iyer",
+    role: "Financial Analyst",
+    avatar: "/4.jpg",
+    text: "Surprised my fiancée with a lehenga from Yazhali Collection — the colour and craftsmanship exceeded our expectations.",
   },
   {
     id: 12,
     name: "Tara Malhotra",
     role: "Influencer",
+    avatar: "/6.jpg",
     text: "The Royal Emerald collection is a masterpiece. I've never felt more confident in ethnic wear.",
   }
 ];
 
-const AVATAR_IMAGES = [
-  'https://res.cloudinary.com/douvhybil/image/upload/v1773984703/avatar_1_o9pzvv.avif',
-  'https://res.cloudinary.com/douvhybil/image/upload/v1773984703/avatar_2_d5h32p.avif',
-  'https://res.cloudinary.com/douvhybil/image/upload/v1773984703/avatar_6_lpcqf9.avif',
-  'https://res.cloudinary.com/douvhybil/image/upload/v1773984704/avatar_4_lv06yp.avif',
-  'https://res.cloudinary.com/douvhybil/image/upload/v1773984703/avatar_5_rnztun.avif',
-  'https://res.cloudinary.com/douvhybil/image/upload/v1773984704/avatar_3_zzrzcp.avif',
-];
-
 const TestimonialCard = ({ t }: { t: typeof TESTIMONIALS[0] }) => {
-  const avatarUrl = AVATAR_IMAGES[(t.id - 1) % AVATAR_IMAGES.length];
-
   return (
     <div
       className="w-[300px] lg:w-[400px] bg-white rounded-3xl p-6 shadow-sm border border-emerald-900/5 hover:shadow-xl transition-all duration-500 group relative"
@@ -99,7 +100,7 @@ const TestimonialCard = ({ t }: { t: typeof TESTIMONIALS[0] }) => {
 
       <div className="flex items-center gap-4 mb-4">
         <Image
-          src={avatarUrl}
+          src={t.avatar}
           alt={t.name}
           width={48}
           height={48}
